@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #6463e7;
+  /* main card styles */
+  main {
+    background-color: #ffffff;
+    max-width: 920px;
+    margin: 50px auto;
+    border-radius: 23px;
+    text-align: center;
+    /* main title */
+    h1 {
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 100%;
+      color: #1e1f36;
+      padding: 70px 425px 30px 426px;
+    }
+    /* section tag style */
+    section {
+      max-width: 350px;
+      margin: 0px 285px 83px;
+      padding-bottom: 83px;
+      text-align: left;
+
+      /* styles for details section without p tag */
+      details:not(:has(p))[open]::after {
+        content: "No information yet. Thank you for visiting us!";
+        opacity: 1;
+        font-family: Kumbh Sans;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 18px;
+        letter-spacing: 0px;
+        color: red;
+      }
+      /* styling details section */
+      details {
+        border-bottom: solid 1px #e8e8ea;
+        padding: 15px 0px 16px;
+
+        summary {
+          opacity: 1;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 14px;
+          line-height: 100%;
+          color: #1e1f36;
+          padding-bottom: 11px;
+        }
+        p {
+          opacity: 1;
+          font-family: Kumbh Sans;
+          font-weight: 400;
+          font-size: 12px;
+          line-height: 18px;
+          letter-spacing: 0px;
+          color: #787887;
+        }
+      }
+    }
+  }
+}
+/* summary tag styling */
+summary {
+  list-style: none;
+}
+
+summary::after {
+  content: "⌄";
+  margin-left: 8px;
+  width: 8;
+  height: 4;
+  opacity: 1;
+  border-width: 2px;
+  color: #f47b56;
+}
+
+details[open] summary::after {
+  content: "⌃";
+}
